@@ -1,0 +1,22 @@
+{
+  "name": "cold-email-writer",
+  "version": "1.0.0",
+  "description": "Generative AI Cold Email Writer powered by local LLMs via Ollama with Node.js & Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "cold-email",
+    "generative-ai",
+    "ollama",
+    "express",
+    "local-llm"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
